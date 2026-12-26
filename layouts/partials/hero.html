@@ -25,7 +25,12 @@ html { scroll-behavior: smooth; }
   var v = document.querySelector('.hero-video video');
   if (!v) return;
   // Fallback for browsers that stall on the last frame instead of looping.
-  v.addEventListener('ended', function () { v.currentTime = 0; var p = v.play(); if (p) p.catch(function () {}); });
+  function play() { var p = v.play(); if (p) p.catch(function () {}); }
+  v.addEventListener('ended', function () { v.currentTime = 0; play(); });
+  // Browsers pause the video when the visitor leaves the page (e.g. opens an artwork) and
+  // don't resume it when they come back with the Back button, so restart it ourselves.
+  window.addEventListener('pageshow', play);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) play(); });
 })();
 </script>
 {{ end }}
