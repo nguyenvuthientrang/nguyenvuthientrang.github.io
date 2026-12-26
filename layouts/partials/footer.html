@@ -26,6 +26,9 @@
     .cc-diary video { width: 100%; height: auto; mix-blend-mode: multiply; transition: transform 200ms; }
     .cc-diary:hover video { transform: scale(1.15); }
     body.dark-theme .cc-diary video { filter: invert(1); mix-blend-mode: screen; }
+    /* Dark-mode links get a gradient background clipped to their text. This link has no text, and Firefox
+       then paints the gradient as a box behind the video, so turn it off here. */
+    body.dark-theme .cc-diary { background-image: none; }
     </style>
     <script>
     (function () {
