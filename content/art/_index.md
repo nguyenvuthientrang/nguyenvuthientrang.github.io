@@ -5,7 +5,7 @@ hero_video_mobile: "/images/art/karina-loop-mobile.mp4"
 hero_poster: "/images/art/karina-loop-poster.jpg"
 ---
 
-<p style="text-align: center;">A few drawings of mine.</p>
+<p style="text-align: center;">Some of my art.</p>
 
 <div class="art-gallery">
   <div class="art-slideshow">
