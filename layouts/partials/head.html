@@ -27,6 +27,21 @@
         <title>{{- .Site.Title -}}&nbsp;•&nbsp;{{- .Title -}}</title>
     {{ end }}
 
+    <!-- Swap the tab title while the visitor is on another tab -->
+    <script>
+    (function () {
+      var original = document.title;
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) {
+          original = document.title;
+          document.title = 'GET BACK HERE!!!! 🥺';
+        } else {
+          document.title = original;
+        }
+      });
+    })();
+    </script>
+
     <!-- Define OpenGraph (OG) properties -->
     <meta property="og:title" content="{{ .Site.Title }}" />
     <meta property="og:type" content="website" />
