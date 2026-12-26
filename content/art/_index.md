@@ -1,6 +1,7 @@
 ---
 title: "Art"
 hero_video: "/images/art/karina-loop.mp4"
+hero_video_mobile: "/images/art/karina-loop-mobile.mp4"
 hero_poster: "/images/art/karina-loop-poster.jpg"
 ---
 
@@ -28,7 +29,7 @@ hero_poster: "/images/art/karina-loop-poster.jpg"
     <div class="art-viewer-slide"><a href="/images/art/karina-side-right.png"><img src="/images/art/karina-side-right.png" alt="Karina, side view facing left"></a></div>
     <div class="art-viewer-slide"><a href="/images/art/karina-material-preview.png"><img src="/images/art/karina-material-preview.png" alt="Karina, material preview" loading="lazy"></a></div>
     <div class="art-viewer-slide"><a href="/images/art/karina-closeup.png"><img src="/images/art/karina-closeup.png" alt="Karina, close-up" loading="lazy"></a></div>
-    <div class="art-viewer-slide"><a href="/images/art/karina-loop.mp4"><video muted loop playsinline preload="none" poster="/images/art/karina-loop-poster.jpg" aria-label="Karina, looping close-up animation"><source src="/images/art/karina-loop.mp4" type="video/mp4"></video></a></div>
+    <div class="art-viewer-slide"><a href="/images/art/karina-loop.mp4"><video muted loop playsinline preload="none" poster="/images/art/karina-loop-poster.jpg" aria-label="Karina, looping close-up animation"><source src="/images/art/karina-loop-mobile.mp4" type="video/mp4" media="(max-width: 900px)"><source src="/images/art/karina-loop.mp4" type="video/mp4"></video></a></div>
   </div>
   <button class="art-viewer-btn art-viewer-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg></button>
   <button class="art-viewer-btn art-viewer-prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 6 9 12 15 18"></polyline></svg></button>
