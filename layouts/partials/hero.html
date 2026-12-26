@@ -1,0 +1,31 @@
+{{/* Full-screen looping video above the normal page layout. Enabled per page with `hero_video` in front matter. */}}
+{{ with .Params.hero_video }}
+<section class="hero-video">
+    <video autoplay muted loop playsinline preload="auto"{{ with $.Params.hero_poster }} poster="{{ . }}"{{ end }} aria-hidden="true">
+        <source src="{{ . }}" type="video/mp4">
+    </video>
+    <a class="hero-scroll" href="#page" aria-label="Scroll down">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </a>
+</section>
+<style>
+/* Absolutely positioned so it adds no height to <body>: the theme's dark mode relies on <body> being empty in the flow. */
+.hero-video { position: absolute; top: 0; left: 0; width: 100%; height: 100vh; height: 100svh; overflow: hidden; background: #000; }
+.hero-video video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-scroll { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); color: #fff; opacity: 0.8; line-height: 0; filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6)); animation: hero-bob 2s ease-in-out infinite; }
+.hero-scroll:hover { opacity: 1; }
+@keyframes hero-bob { 0%, 100% { margin-bottom: 0; } 50% { margin-bottom: -6px; } }
+@media (prefers-reduced-motion: reduce) { .hero-scroll { animation: none; } }
+/* The page wrapper is absolutely positioned at the top by the theme; start it below the hero instead. */
+body.has-hero .outer { top: 100vh; top: 100svh; }
+html { scroll-behavior: smooth; }
+</style>
+<script>
+(function () {
+  var v = document.querySelector('.hero-video video');
+  if (!v) return;
+  // Fallback for browsers that stall on the last frame instead of looping.
+  v.addEventListener('ended', function () { v.currentTime = 0; var p = v.play(); if (p) p.catch(function () {}); });
+})();
+</script>
+{{ end }}

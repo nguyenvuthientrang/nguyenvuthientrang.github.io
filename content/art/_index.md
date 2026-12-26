@@ -1,5 +1,7 @@
 ---
 title: "Art"
+hero_video: "/images/art/karina-loop.mp4"
+hero_poster: "/images/art/karina-loop-poster.jpg"
 ---
 
 <p style="text-align: center;">A few drawings of mine.</p>

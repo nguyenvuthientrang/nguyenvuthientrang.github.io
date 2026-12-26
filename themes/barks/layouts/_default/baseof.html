@@ -4,9 +4,11 @@
 
     {{- partial "head.html" . -}}
 
-    <body>
+    <body class="{{ if .Params.hero_video }}has-hero{{ end }}">
 
-        <div class="outer">
+        {{- partial "hero.html" . -}}
+
+        <div class="outer" id="page">
             <div class="middle">
                 <div class="inner">
                     
